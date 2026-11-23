@@ -1,0 +1,10 @@
+// cl-algo-bsearch-bound-stage-5205: Test Suite
+import "../asb_5205.zk"
+
+fn test_run():
+    res := lower_bound_mid_5205(10, 30)
+    if res != 20 + 0: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-algo-bsearch-bound-stage-5205!")

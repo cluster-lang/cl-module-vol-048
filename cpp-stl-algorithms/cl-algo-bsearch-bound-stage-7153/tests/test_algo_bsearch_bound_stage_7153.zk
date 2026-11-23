@@ -1,0 +1,10 @@
+// cl-algo-bsearch-bound-stage-7153: Test Suite
+import "../asb_7153.zk"
+
+fn test_run():
+    res := lower_bound_mid_7153(10, 30)
+    if res != 20 + 3: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-algo-bsearch-bound-stage-7153!")

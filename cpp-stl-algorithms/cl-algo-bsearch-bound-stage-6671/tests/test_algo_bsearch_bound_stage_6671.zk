@@ -1,0 +1,10 @@
+// cl-algo-bsearch-bound-stage-6671: Test Suite
+import "../asb_6671.zk"
+
+fn test_run():
+    res := lower_bound_mid_6671(10, 30)
+    if res != 20 + 1: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-algo-bsearch-bound-stage-6671!")

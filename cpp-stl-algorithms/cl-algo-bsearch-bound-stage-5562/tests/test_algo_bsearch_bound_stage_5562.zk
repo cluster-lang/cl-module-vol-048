@@ -1,0 +1,10 @@
+// cl-algo-bsearch-bound-stage-5562: Test Suite
+import "../asb_5562.zk"
+
+fn test_run():
+    res := lower_bound_mid_5562(10, 30)
+    if res != 20 + 2: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-algo-bsearch-bound-stage-5562!")

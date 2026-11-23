@@ -1,0 +1,10 @@
+// cl-algo-bsearch-bound-stage-8181: Test Suite
+import "../asb_8181.zk"
+
+fn test_run():
+    res := lower_bound_mid_8181(10, 30)
+    if res != 20 + 1: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-algo-bsearch-bound-stage-8181!")

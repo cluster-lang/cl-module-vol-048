@@ -1,0 +1,10 @@
+// cl-algo-introsort-median3-stage-497: Test Suite
+import "../asm_497.zk"
+
+fn test_run():
+    res := median3_calc_497(10, 50, 30)
+    if res != 30 + 7: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-algo-introsort-median3-stage-497!")

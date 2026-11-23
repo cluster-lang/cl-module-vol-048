@@ -1,0 +1,10 @@
+// cl-algo-bsearch-bound-stage-8580: Test Suite
+import "../asb_8580.zk"
+
+fn test_run():
+    res := lower_bound_mid_8580(10, 30)
+    if res != 20 + 0: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-algo-bsearch-bound-stage-8580!")
